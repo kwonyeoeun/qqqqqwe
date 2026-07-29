@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>고려와 조선의 나한상 — 재질·조형·의미의 비교</title>
+  <meta name="description" content="고려 청자 나한상과 조선 흥국사 나한상을 3D 웹뷰어로 비교하며 옛사람들의 세계관과 소망을 만나봅니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/index.css" />
+</head>
+<body>
+
+  <!-- ── 헤더 ──────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">
+        나한상 웹전시
+        <span>고려 · 조선</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" class="active">전시 홈</a>
+        <a href="pages/detail-goryeo.html">고려 청자</a>
+        <a href="pages/detail-heungguksa.html">조선 목조</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── 히어로 ─────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <p class="hero-eyebrow fade-up">웹 전시 · 2026</p>
+        <h1 class="hero-title fade-up fade-up-d1" id="hero-title"></h1>
+        <p class="hero-subtitle fade-up fade-up-d2" id="hero-subtitle"></p>
+        <blockquote class="hero-question fade-up fade-up-d2" id="hero-question"></blockquote>
+        <p class="hero-intro fade-up fade-up-d3" id="hero-intro"></p>
+        <a href="#list" class="btn-start fade-up fade-up-d4" id="btn-start">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ── 전시 소개 ──────────────────────────────────────── -->
+    <section class="section-intro">
+      <div class="container">
+        <p class="section-label">전시 소개</p>
+        <h2 class="section-title">두 시대, 하나의 본질</h2>
+        <div class="intro-grid" id="intro-grid">
+          <!-- JS로 삽입 -->
+        </div>
+        <div class="core-message" id="core-message"></div>
+      </div>
+    </section>
+
+    <!-- ── 전시품 목록 ─────────────────────────────────────── -->
+    <section class="section-list" id="list">
+      <div class="container">
+        <div class="list-header">
+          <p class="section-label">전시품 목록</p>
+          <h2 class="section-title" id="list-title"></h2>
+          <p class="list-guide" id="list-guide"></p>
+        </div>
+        <div class="artifact-grid" id="artifact-grid">
+          <!-- JS로 삽입 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 비교 포인트 ─────────────────────────────────────── -->
+    <section class="section-compare">
+      <div class="container">
+        <p class="section-label">한눈에 비교</p>
+        <h2 class="section-title">고려 vs 조선 나한상 비교표</h2>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>비교 항목</th>
+                <th>고려 청자 나한상</th>
+                <th>조선 흥국사 나한상</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>시대</td>
+                <td>고려</td>
+                <td>조선전기 (1650년 중수)</td>
+              </tr>
+              <tr>
+                <td>재질</td>
+                <td>청자 (비색 유약 + 철화)</td>
+                <td>목조</td>
+              </tr>
+              <tr>
+                <td>조형 특징</td>
+                <td>형식적·화려한 곡선미</td>
+                <td>사실적·입체적 표현</td>
+              </tr>
+              <tr>
+                <td>표정·자세</td>
+                <td>정형화된 위엄 있는 자세</td>
+                <td>다양하고 생동감 있는 자세</td>
+              </tr>
+              <tr>
+                <td>특이 포인트</td>
+                <td>긴 눈썹·수염·입술</td>
+                <td>긴 눈썹·수염·입술 + 동물 배치</td>
+              </tr>
+              <tr>
+                <td>자연 요소</td>
+                <td>구름·연꽃 장식</td>
+                <td>사자·호랑이 등 동물</td>
+              </tr>
+              <tr>
+                <td>소장처</td>
+                <td>국립중앙박물관</td>
+                <td>흥국사 (국가유산디지털서비스)</td>
+              </tr>
+              <tr>
+                <td>공통 본질</td>
+                <td colspan="2" style="text-align:center; color: var(--gold); font-weight:600;">깨달음을 이룬 성자(聖者) — 나한</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── 푸터 ──────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container" id="footer-content"></div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/index.js"></script>
+</body>
+</html>
